@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-bg: #05070a;
+  --color-card-bg: #11141d;
+  --color-border: #232a3d;
+  --color-text-main: #f0f2f5;
+  --color-text-dim: #8e96aa;
+  --color-accent: #3b82f6;
+  --color-sun-glow: rgba(255, 214, 0, 0.2);
+  --color-moon-light: #d1d5db;
+}
+
+:root {
+  --bg: #05070a;
+  --card-bg: #11141d;
+  --border: #232a3d;
+  --text-main: #f0f2f5;
+  --text-dim: #8e96aa;
+  --accent: #3b82f6;
+  --sun-glow: rgba(255, 214, 0, 0.2);
+  --moon-light: #d1d5db;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-main);
+}
