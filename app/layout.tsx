@@ -2,8 +2,8 @@ import type {Metadata} from 'next';
 import './globals.css'; // Global styles
 
 export const metadata: Metadata = {
-  title: 'My Google AI Studio App',
-  description: 'My Google AI Studio App',
+  title: 'LUNA System | Astronomical Visualization',
+  description: 'A high-performance, AI-driven astronomical visualization and simulation platform.',
 };
 
 export default function RootLayout({children}: {children: React.ReactNode}) {
